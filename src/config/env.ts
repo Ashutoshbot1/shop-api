@@ -8,6 +8,11 @@ const port = z.coerce.number().int().min(1).max(65535);
 const envSchema = z.object({
   PORT: port,
   DB_PORT: port,
+  DB_HOST: z.string().trim().min(1),
+  POSTGRES_DB: z.string().trim().min(1),
+  POSTGRES_USER: z.string().trim().min(1),
+  // Preserve whitespace in the configured password.
+  POSTGRES_PASSWORD: z.string().min(1),
 });
 
 export const env = envSchema.parse(process.env);

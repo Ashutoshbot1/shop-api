@@ -2,9 +2,9 @@ import { Pool } from "pg";
 import { env } from "./env.js";
 
 export const pool = new Pool({
-  host: process.env.DB_HOST,
+  host: env.DB_HOST,
   port: env.DB_PORT,
-  user: process.env.POSTGRES_USER,
-  password: process.env.POSTGRES_PASSWORD,
-  database: process.env.POSTGRES_DB,
+  user: env.POSTGRES_USER,
+  password: env.POSTGRES_PASSWORD,
+  database: env.POSTGRES_DB,
 });
