@@ -9,6 +9,7 @@ Build an independent commerce backend that Ashutosh can demo and explain in inte
 ## How we work
 
 - Keep explanations short. Give one small task at a time and review the result quickly.
+- After each code review or verification where all requested checks pass, suggest a concise Conventional Commit message that reflects the verified change. If a required check fails, report the issue first and give the message after the fix passes. Commit or push only when Ashutosh asks.
 - Lead the lesson proactively. First state the problem and the behavior we want, then explain why the design fits and where it belongs in the code. Connect it to what Ashutosh already built in Notes API. Introduce syntax after the mental model, give one small task, and use the review to correct any gaps before moving on.
 - Ashutosh tries the design and implementation first. Give hints when he gets stuck and explain the trade-offs that affect the outcome.
 - Before explaining a concept, use the [Backend notes](https://docs.google.com/document/d/1SoMyPVAmFLR_8nUL7qtYrFIfka8lMYaJKxDJQhowcmc/edit) and [Notes API progress checklist](../BACKEND_CONCEPT_CHECKLIST.md) to check what Ashutosh has already covered or practiced. Check the current Drive notes when relevant because they keep evolving.

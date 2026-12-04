@@ -7,4 +7,9 @@ export const pool = new Pool({
   user: env.POSTGRES_USER,
   password: env.POSTGRES_PASSWORD,
   database: env.POSTGRES_DB,
+  connectionTimeoutMillis: 3000,
+});
+
+pool.on("error", (error) => {
+  console.error("Ideal PostgressSQL Connection failed: ", error.message);
 });
